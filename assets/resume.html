@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Akhil Pilli</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #fff;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            font-size: 28px;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+        .header p {
+            color: #64748b;
+            font-size: 14px;
+        }
+        .header .contact-info {
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .header .contact-info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .section {
+            margin-bottom: 25px;
+        }
+        .section h2 {
+            font-size: 16px;
+            color: #2563eb;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .job {
+            margin-bottom: 15px;
+        }
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+        .job h3 {
+            font-size: 14px;
+            color: #1e293b;
+        }
+        .job .company {
+            font-size: 13px;
+            color: #2563eb;
+            font-weight: 500;
+        }
+        .job .date {
+            font-size: 12px;
+            color: #64748b;
+        }
+        .job ul {
+            margin-top: 8px;
+            padding-left: 20px;
+        }
+        .job li {
+            font-size: 12px;
+            color: #475569;
+            margin-bottom: 4px;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        .skill-category h4 {
+            font-size: 13px;
+            color: #1e293b;
+            margin-bottom: 5px;
+        }
+        .skill-category p {
+            font-size: 12px;
+            color: #64748b;
+        }
+        .education h3 {
+            font-size: 14px;
+            color: #1e293b;
+        }
+        .education p {
+            font-size: 12px;
+            color: #64748b;
+        }
+        @media print {
+            body {
+                padding: 20px;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>AKHIL PILLI</h1>
+        <p>IT Quality Architect & Validation Specialist</p>
+        <div class="contact-info">
+            <a href="mailto:pilli.akhil@gmail.com">pilli.akhil@gmail.com</a> |
+            <a href="tel:+917661876146">+91 7661876146</a> |
+            Krishna District, Andhra Pradesh, India
+        </div>
+    </header>
+
+    <section class="section">
+        <h2>Professional Summary</h2>
+        <p style="font-size: 13px; color: #475569;">
+            A passionate and innovation-driven IT Quality Architect and Validation Specialist with expertise in compliance leadership, automation testing, and digital transformation. Experienced across ERP platforms (SAP-MM, PP, QM), LIMS, MES, ServiceNow, and modern data tools. Creator of cutting-edge platforms including PHENIX, VISDOM, TestGen, DocGen, and NOVA. Strong foundation in CSA, ITIL, and risk-based validation.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <h3>Senior Specialist - IT Quality & Innovation Lead</h3>
+                    <span class="company">Bristol Myers Squibb</span>
+                </div>
+                <span class="date">Nov 2023 - Present</span>
+            </div>
+            <ul>
+                <li>Led end-to-end CSV for Syncade/PAS-X MES platform covering Recipe Management, EBR, Material Genealogy</li>
+                <li>Validated PAS-X-SAP PP/MM bidirectional interfaces for Material Master synchronization</li>
+                <li>Automated regression test suites using Playwright, reducing manual testing effort by 50%</li>
+                <li>Architected NOVA - centralized validation and AI platform integrating smart automation</li>
+                <li>Created PHENIX - first no-code test automation engine within ITQA function</li>
+                <li>Designed Power BI dashboards for KPI tracking across CAPEX and validation lifecycle</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <h3>CSV Analyst</h3>
+                    <span class="company">Curia Global</span>
+                </div>
+                <span class="date">May 2022 - Oct 2023</span>
+            </div>
+            <ul>
+                <li>Delivered validation across Drug Discovery, API, Fill-Finish, and Biologics verticals for 29+ global sites</li>
+                <li>Pioneered CSA-based validation strategies using risk-based and unscripted testing</li>
+                <li>Implemented OnePlatform for centralized tracking of user access and validation deliverables</li>
+                <li>Delivered 20+ ad-hoc validation projects in a single year</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <h3>C&Q Engineer</h3>
+                    <span class="company">Hyde Engineering + Consulting</span>
+                </div>
+                <span class="date">Sep 2021 - May 2022</span>
+            </div>
+            <ul>
+                <li>Authored and executed qualification protocols (DQ, IQ, OQ, PQ) for 150+ equipment pieces</li>
+                <li>Supported PAS-X MES integration across dispensing to dispatch workflows</li>
+                <li>Completed 150+ validations in under 3 months for greenfield biotech facilities</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <div class="job-header">
+                <div>
+                    <h3>CSV Engineer</h3>
+                    <span class="company">AR Software Consulting Pvt Ltd</span>
+                </div>
+                <span class="date">Apr 2020 - Sep 2021</span>
+            </div>
+            <ul>
+                <li>Designed and implemented custom QMS workflows for quality oversight</li>
+                <li>Prepared core validation deliverables including URS, FS, RA, IQ, OQ, and PQ documentation</li>
+                <li>Contributed to data integrity programs ensuring ALCOA principles compliance</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Key Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h4>Validation & Compliance</h4>
+                <p>CSV, CSA, Risk-Based Validation, GxP, 21 CFR Part 11, EU Annex 11, FMEA, RTM</p>
+            </div>
+            <div class="skill-category">
+                <h4>Automation & Testing</h4>
+                <p>Playwright, HP ALM, JIRA, No-Code Automation, Test Case Generation</p>
+            </div>
+            <div class="skill-category">
+                <h4>AI & Smart Automation</h4>
+                <p>LangChain, FAISS, Mistral, Generative AI, Vector DBs, N8N, Make</p>
+            </div>
+            <div class="skill-category">
+                <h4>Tools & Technologies</h4>
+                <p>Power BI, Power Automate, ServiceNow, Azure, SQL, Python, React JS</p>
+            </div>
+            <div class="skill-category">
+                <h4>Lab & Manufacturing Systems</h4>
+                <p>LabWare, LabVantage, PAS-X MES, AVEVA, Delta V, SAP, Oracle EBS, SCADA</p>
+            </div>
+            <div class="skill-category">
+                <h4>Governance & ITSM</h4>
+                <p>ITIL 4 Certified, Change Control, Incident Management, NIST CSF</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Education</h2>
+        <div class="education">
+            <h3>National Institute of Technology, Andhra Pradesh</h3>
+            <p>B.Tech in Biotechnology | CGPA: 7.24/10 | 2020</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Awards & Recognition</h2>
+        <ul style="font-size: 12px; color: #475569; padding-left: 20px;">
+            <li>11-Time Bravo Award Nominee at Bristol Myers Squibb</li>
+            <li>Exceeded Performance Rating - Top-tier annual rating at BMS</li>
+            <li>Promoted to Senior Specialist for sustained innovation and performance</li>
+            <li>Excellence in Consulting Award from client Biocon</li>
+            <li>Employee of the Quarter at Software Options</li>
+        </ul>
+    </section>
+</body>
+</html>
