@@ -9,11 +9,17 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Animated Background -->
+    <div class="bg-animated"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">Akhil Pilli</a>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link">About Me</a></li>
                 <li><a href="career.html" class="nav-link">Career</a></li>
                 <li><a href="contact.html" class="nav-link active">Contact</a></li>
@@ -30,7 +36,7 @@
 
     <!-- Page Header -->
     <header class="page-header">
-        <h1>Get In Touch</h1>
+        <h1><i class="fas fa-paper-plane" style="margin-right: 1rem;"></i>Get In Touch</h1>
         <p>I'm always open to discussing new opportunities, innovative projects, or ways to contribute to your organization</p>
     </header>
 
@@ -38,6 +44,7 @@
     <section class="section">
         <div class="container">
             <h2 class="section-title">Contact Information</h2>
+            <p class="section-subtitle">Let's connect and create something amazing together</p>
             <div class="contact-grid">
                 <div class="contact-card">
                     <div class="contact-icon">
@@ -65,9 +72,10 @@
     </section>
 
     <!-- Social Links Section -->
-    <section class="section" style="background-color: var(--white);">
+    <section class="section section-light">
         <div class="container">
             <h2 class="section-title">Connect With Me</h2>
+            <p class="section-subtitle">Find me on professional networks</p>
             <div class="contact-grid">
                 <a href="https://github.com/PILLIAKHIL0502" target="_blank" class="contact-card" style="cursor: pointer;">
                     <div class="contact-icon" style="background: linear-gradient(135deg, #333 0%, #24292e 100%);">
@@ -98,9 +106,10 @@
     <section class="section">
         <div class="container">
             <h2 class="section-title">Full Address</h2>
+            <p class="section-subtitle">Where to find me</p>
             <div class="education-card">
-                <h3><i class="fas fa-home" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Residential Address</h3>
-                <p style="margin-top: 1rem; line-height: 1.8;">
+                <h3><i class="fas fa-home" style="margin-right: 0.75rem;"></i> Residential Address</h3>
+                <p style="margin-top: 1.5rem; line-height: 2;">
                     2-89 Janalagadda Village<br>
                     Putrela Post, Visannapeta Mandal<br>
                     Krishna District - 521227<br>
@@ -111,20 +120,21 @@
     </section>
 
     <!-- Vision Section -->
-    <section class="section" style="background-color: var(--white);">
+    <section class="section section-light">
         <div class="container">
             <h2 class="section-title">My Vision</h2>
-            <div class="education-card" style="max-width: 800px;">
-                <p style="font-size: 1.125rem; line-height: 1.9; color: var(--text-color);">
-                    <em>"Empowering the digital future by blending quality compliance with next-gen automation,
-                    enabling faster, smarter, and safer delivery of life-changing medicines."</em>
+            <p class="section-subtitle">What drives my passion for innovation</p>
+            <div class="education-card" style="max-width: 900px;">
+                <p style="font-size: 1.25rem; line-height: 2; font-style: italic; background: linear-gradient(135deg, #a78bfa 0%, #ec4899 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                    "Empowering the digital future by blending quality compliance with next-gen automation,
+                    enabling faster, smarter, and safer delivery of life-changing medicines."
                 </p>
-                <p style="margin-top: 1.5rem; color: var(--text-light);">
+                <p style="margin-top: 2rem; line-height: 1.9;">
                     I am truly enthusiastic to contribute directly to businesses, working cross-functionally
                     to implement policy-driven data standards, ensure system alignment with lifecycle processes,
                     and lead initiatives that bridge IT, quality, and operational excellence.
                 </p>
-                <p style="margin-top: 1rem; color: var(--text-light);">
+                <p style="margin-top: 1.25rem; line-height: 1.9;">
                     With a strong foundation in CSA, ITIL, and risk-based validation, I aim to champion
                     digital dexterity, simplify complexity, and drive transformational value across organizations.
                 </p>
@@ -133,17 +143,15 @@
     </section>
 
     <!-- CTA Section -->
-    <section class="section" style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%); color: var(--white);">
-        <div class="container" style="text-align: center;">
-            <h2 style="font-size: 2rem; margin-bottom: 1rem;">Ready to Collaborate?</h2>
-            <p style="font-size: 1.125rem; margin-bottom: 2rem; opacity: 0.9;">
-                Let's discuss how I can contribute to your organization's digital transformation journey.
-            </p>
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Collaborate?</h2>
+            <p>Let's discuss how I can contribute to your organization's digital transformation journey.</p>
             <div class="hero-buttons">
-                <a href="mailto:pilli.akhil@gmail.com" class="btn" style="background-color: var(--white); color: var(--primary-color);">
+                <a href="mailto:pilli.akhil@gmail.com" class="btn btn-primary">
                     <i class="fas fa-envelope"></i> Send Email
                 </a>
-                <a href="assets/Akhil_Pilli_Resume.pdf" download class="btn" style="background-color: transparent; color: var(--white); border: 2px solid var(--white);">
+                <a href="assets/Akhil_Pilli_Resume.pdf" download class="btn btn-secondary">
                     <i class="fas fa-download"></i> Download Resume
                 </a>
             </div>
@@ -153,7 +161,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <div class="social-links" style="margin-bottom: 1.5rem;">
+            <div class="social-links">
                 <a href="https://github.com/PILLIAKHIL0502" target="_blank" class="social-link">
                     <i class="fab fa-github"></i>
                 </a>
@@ -164,14 +172,48 @@
                     <i class="fas fa-envelope"></i>
                 </a>
             </div>
-            <p>&copy; 2024 Akhil Pilli. All rights reserved.</p>
+            <p style="margin-top: 1.5rem;">&copy; 2024 Akhil Pilli. Crafted with passion and innovation.</p>
         </div>
     </footer>
 
     <script>
+        // Mobile Menu Toggle
         function toggleMenu() {
-            document.querySelector('.nav-menu').classList.toggle('active');
+            document.getElementById('navMenu').classList.toggle('active');
         }
+
+        // Generate Particles
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 50;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 4 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+
+                const colors = ['#00d4ff', '#b14aed', '#ff2e97', '#00ff88', '#ffd93d'];
+                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                particle.style.boxShadow = `0 0 10px ${particle.style.background}`;
+
+                container.appendChild(particle);
+            }
+        }
+
+        createParticles();
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(10, 10, 15, 0.95)';
+            } else {
+                navbar.style.background = 'rgba(10, 10, 15, 0.8)';
+            }
+        });
     </script>
 </body>
 </html>

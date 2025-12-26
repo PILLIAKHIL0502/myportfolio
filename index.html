@@ -9,11 +9,17 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Animated Background -->
+    <div class="bg-animated"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <a href="index.html" class="logo">Akhil Pilli</a>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="navMenu">
                 <li><a href="index.html" class="nav-link active">About Me</a></li>
                 <li><a href="career.html" class="nav-link">Career</a></li>
                 <li><a href="contact.html" class="nav-link">Contact</a></li>
@@ -31,20 +37,24 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
+            <span class="hero-badge">
+                <i class="fas fa-rocket"></i> Available for Opportunities
+            </span>
             <h1 class="hero-title">Akhil Pilli</h1>
-            <p class="hero-subtitle">IT Quality Architect & Validation Specialist</p>
+            <p class="hero-subtitle">
+                <span class="gradient-text">IT Quality Architect</span> & Validation Specialist
+            </p>
             <p class="hero-description">
                 A passionate and innovation-driven professional bringing a unique blend of compliance leadership,
                 automation testing expertise, and digital transformation mindset. Specializing in translating
-                strategic decisions and standards into practical, audit-ready implementations across ERP platforms,
-                LIMS, MES, and modern data tools.
+                strategic decisions into practical, audit-ready implementations across ERP, LIMS, MES, and AI platforms.
             </p>
             <div class="hero-buttons">
                 <a href="assets/Akhil_Pilli_Resume.pdf" download class="btn btn-primary">
                     <i class="fas fa-download"></i> Download Resume
                 </a>
                 <a href="contact.html" class="btn btn-secondary">
-                    <i class="fas fa-envelope"></i> Get in Touch
+                    <i class="fas fa-paper-plane"></i> Get in Touch
                 </a>
             </div>
         </div>
@@ -54,6 +64,7 @@
     <section class="section" id="about">
         <div class="container">
             <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Innovation meets compliance in everything I do</p>
             <div class="about-content">
                 <div class="about-text">
                     <h3>Innovation-Driven Quality Leader</h3>
@@ -63,8 +74,8 @@
                     </p>
                     <p>
                         Throughout my journey, I've led the development of cutting-edge platforms including
-                        PHENIX (no-code Playwright-based automation engine), VISDOM (generative AI assistant),
-                        TestGen (intelligent test case generator), DocGen (smart document generator), and
+                        PHENIX (no-code Playwright automation), VISDOM (generative AI assistant),
+                        TestGen (intelligent test generator), DocGen (smart document engine), and
                         Gravity & T-ReX (validation lifecycle tools).
                     </p>
                     <p>
@@ -95,9 +106,10 @@
     </section>
 
     <!-- Key Innovations Section -->
-    <section class="section" style="background-color: var(--white);">
+    <section class="section section-light">
         <div class="container">
             <h2 class="section-title">Key Innovations</h2>
+            <p class="section-subtitle">Transforming validation through automation and AI</p>
             <div class="projects-grid">
                 <div class="project-card">
                     <div class="project-icon"><i class="fas fa-robot"></i></div>
@@ -117,7 +129,7 @@
                     <div class="project-icon"><i class="fas fa-code"></i></div>
                     <div class="project-info">
                         <h3>TestGen</h3>
-                        <p>Test case generator leveraging historical ALM data for reusable, intelligent test asset creation.</p>
+                        <p>Test case generator leveraging historical ALM data for reusable, intelligent test asset creation with smart coverage analysis.</p>
                     </div>
                 </div>
                 <div class="project-card">
@@ -128,17 +140,17 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-project-diagram"></i></div>
+                    <div class="project-icon"><i class="fas fa-atom"></i></div>
                     <div class="project-info">
                         <h3>NOVA</h3>
                         <p>Nexgen Optimization to Validation & AI - centralized validation and AI platform integrating smart automation, analytics, and document generation.</p>
                     </div>
                 </div>
                 <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-check-double"></i></div>
+                    <div class="project-icon"><i class="fas fa-project-diagram"></i></div>
                     <div class="project-info">
                         <h3>Gravity & T-ReX</h3>
-                        <p>Validation lifecycle and traceability tools ensuring compliance, transparency, and audit-readiness.</p>
+                        <p>Validation lifecycle and traceability tools ensuring compliance, transparency, and audit-readiness across all systems.</p>
                     </div>
                 </div>
             </div>
@@ -149,6 +161,7 @@
     <section class="section" id="skills">
         <div class="container">
             <h2 class="section-title">Skills & Expertise</h2>
+            <p class="section-subtitle">A comprehensive toolkit for digital transformation</p>
             <div class="skills-grid">
                 <div class="skill-category">
                     <h3><i class="fas fa-clipboard-check"></i> Validation & Compliance</h3>
@@ -231,14 +244,31 @@
     </section>
 
     <!-- Education Section -->
-    <section class="section" style="background-color: var(--white);">
+    <section class="section section-light">
         <div class="container">
             <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">Building a strong foundation</p>
             <div class="education-card">
-                <h3>National Institute of Technology, Andhra Pradesh</h3>
+                <h3><i class="fas fa-graduation-cap" style="margin-right: 0.75rem;"></i>National Institute of Technology, Andhra Pradesh</h3>
                 <h4>B.Tech in Biotechnology</h4>
                 <p>CGPA: 7.24 / 10</p>
-                <p style="margin-top: 0.5rem; color: var(--text-light);">Class of 2020</p>
+                <p style="margin-top: 0.5rem;">Class of 2020</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Collaborate?</h2>
+            <p>Let's discuss how I can contribute to your organization's digital transformation journey.</p>
+            <div class="hero-buttons">
+                <a href="mailto:pilli.akhil@gmail.com" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i> Send Email
+                </a>
+                <a href="career.html" class="btn btn-secondary">
+                    <i class="fas fa-briefcase"></i> View Career
+                </a>
             </div>
         </div>
     </section>
@@ -246,7 +276,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <div class="social-links" style="margin-bottom: 1.5rem;">
+            <div class="social-links">
                 <a href="https://github.com/PILLIAKHIL0502" target="_blank" class="social-link">
                     <i class="fab fa-github"></i>
                 </a>
@@ -257,25 +287,66 @@
                     <i class="fas fa-envelope"></i>
                 </a>
             </div>
-            <p>&copy; 2024 Akhil Pilli. All rights reserved.</p>
+            <p style="margin-top: 1.5rem;">&copy; 2024 Akhil Pilli. Crafted with passion and innovation.</p>
         </div>
     </footer>
 
     <script>
+        // Mobile Menu Toggle
         function toggleMenu() {
-            document.querySelector('.nav-menu').classList.toggle('active');
+            document.getElementById('navMenu').classList.toggle('active');
         }
 
-        // Intersection Observer for fade-in animations
+        // Generate Particles
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 50;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 4 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 2) + 's';
+
+                // Random colors
+                const colors = ['#00d4ff', '#b14aed', '#ff2e97', '#00ff88', '#ffd93d'];
+                particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+                particle.style.boxShadow = `0 0 10px ${particle.style.background}`;
+
+                container.appendChild(particle);
+            }
+        }
+
+        // Initialize particles on load
+        createParticles();
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     entry.target.classList.add('visible');
                 }
             });
-        }, { threshold: 0.1 });
+        }, observerOptions);
 
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        document.querySelectorAll('.fade-in, .scale-in').forEach(el => observer.observe(el));
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(10, 10, 15, 0.95)';
+            } else {
+                navbar.style.background = 'rgba(10, 10, 15, 0.8)';
+            }
+        });
     </script>
 </body>
 </html>
